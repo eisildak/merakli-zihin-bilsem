@@ -1435,13 +1435,13 @@ function renderVisual(question, isMemoryPreview) {
 }
 
 function selectAnswer(selectedIndex) {
-  if (responses[currentIndex] !== null) return;
   const question = activeQuestions[currentIndex];
   const correct = selectedIndex === question.answer;
   responses[currentIndex] = { selectedIndex, correct };
 
   [...elements.answers.children].forEach((button, index) => {
-    button.disabled = true;
+    button.disabled = false;
+    button.classList.remove("selected-neutral", "selected-correct", "selected-wrong", "correct-reveal");
     if (index === selectedIndex) {
       button.classList.add(sessionMode === "exam" ? "selected-neutral" : correct ? "selected-correct" : "selected-wrong");
     }
