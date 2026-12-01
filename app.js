@@ -1048,6 +1048,7 @@ const screens = {
   result: document.querySelector("#result-screen")
 };
 const elements = {
+  brand: document.querySelector(".brand"),
   avatar: document.querySelector("#avatar-button"),
   startExam: document.querySelector("#start-exam"),
   exit: document.querySelector("#exit-quiz"),
@@ -1555,6 +1556,10 @@ function goHome() {
 }
 
 elements.startExam.addEventListener("click", openExamModal);
+elements.brand.addEventListener("click", (event) => {
+  event.preventDefault();
+  goHome();
+});
 elements.avatar.addEventListener("click", goHome);
 elements.exit.addEventListener("click", goHome);
 elements.skip.addEventListener("click", skipQuestion);
