@@ -77,17 +77,18 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 .today-label span { margin-right: 5px; }
 
 .avatar {
+  display: grid;
   width: 40px;
   height: 40px;
+  place-items: center;
+  padding: 0;
   border: 0;
   border-radius: 14px;
-  color: #fff;
   background: #ff9a76;
-  font-size: 17px;
-  font-weight: 900;
   cursor: pointer;
   box-shadow: 0 4px 10px #ff9a7640;
 }
+.avatar-illustration { display: block; width: 34px; height: 34px; }
 
 .home-screen { padding: 38px 0 30px; }
 .welcome-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; }
