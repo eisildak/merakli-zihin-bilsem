@@ -416,10 +416,15 @@ body.modal-open { overflow: hidden; }
 .result-stats div + div { border-left: 1px solid #e8e6f4; }
 .result-stats strong { font-size: 20px; font-weight: 900; }
 .result-stats span { color: var(--muted); font-size: 11px; font-weight: 700; }
-.review-list { max-height: 200px; overflow-y: auto; text-align: left; }
-.review-item { padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 12px; line-height: 1.45; }
-.review-item strong { color: var(--ink); }
-.review-item span { color: var(--muted); }
+.review-section { margin-top: 20px; text-align: left; }
+.review-section h2 { margin: 0 0 5px; font-size: 18px; font-weight: 900; }
+.review-section > p { margin: 0 0 10px; color: var(--muted); font-size: 12px; line-height: 1.45; }
+.review-list { max-height: min(42vh, 360px); overflow-y: auto; }
+.review-item { display: grid; gap: 5px; padding: 12px; border-bottom: 1px solid var(--line); font-size: 12px; line-height: 1.45; }
+.review-item strong, .review-correct { color: var(--ink); font-weight: 900; }
+.review-question, .review-explanation { margin: 0; }
+.review-answer { color: var(--muted); }
+.review-explanation { color: #277c51; }
 .result-actions { display: flex; justify-content: center; gap: 12px; margin-top: 20px; }
 .button-secondary { color: var(--purple-dark); background: #f0eeff; }
 .result-actions .button-primary { color: #fff; background: var(--purple); }

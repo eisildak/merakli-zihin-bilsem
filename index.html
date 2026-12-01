@@ -241,7 +241,11 @@
               <div><strong id="skipped-count">0</strong><span>Boş</span></div>
               <div><strong id="total-count">0</strong><span>Toplam soru</span></div>
             </div>
-            <div class="review-list" id="review-list"></div>
+            <section class="review-section" id="review-section" hidden aria-labelledby="review-heading">
+              <h2 id="review-heading">Yanlış sorulara bir daha bakalım!</h2>
+              <p>Yanlış veya boş bıraktığın soruları, doğru cevapları ve kısa açıklamalarıyla birlikte inceleyelim.</p>
+              <div class="review-list" id="review-list"></div>
+            </section>
             <div class="result-actions">
               <button class="button button-secondary" id="home-button">Ana sayfa</button>
               <button class="button button-primary" id="retry-button">Bir daha dene <span aria-hidden="true">↻</span></button>
@@ -297,16 +301,7 @@
           <details class="sources">
             <summary>İçerik hakkında</summary>
             <div class="sources-panel">
-              <p>Bu kaynaklar içerik ve beceri başlıklarını incelemek içindir. Harici platformlardaki sorular bu sayfaya alınmamıştır; erişim koşulları ve içerik sağlayıcının kendi sorumluluğundadır.</p>
-              <a href="https://bilsem.meb.gov.tr/" target="_blank" rel="noreferrer">MEB BİLSEM portalı (resmî)</a>
-              <a href="https://orgm.meb.gov.tr/www/2026-2027-bilsem-ogrenci-tanilama-ve-yerlestirme-kilavuzu-yayimlandi/icerik/3701" target="_blank" rel="noreferrer">2026–2027 tanılama kılavuzu (resmî MEB)</a>
-              <a href="https://bilsemonline.com/" target="_blank" rel="noreferrer">BİLSEM Online (harici platform)</a>
-              <a href="https://bilsemc2.com/blog/bilsemtablet-bilsem-tablet-sinavina-hazirlik-uygulamasi" target="_blank" rel="noreferrer">bilsemtablet çalışma rehberi (harici kaynak)</a>
-              <a href="https://bilsemteknik.com/bilsem-sorulari" target="_blank" rel="noreferrer">BİLSEM Teknik (harici kaynak)</a>
-              <a href="https://bilsemsoru.com/bilsem-sorulari.html" target="_blank" rel="noreferrer">BİLSEM Soru (harici kaynak)</a>
-              <a href="https://bilsemzeka.com/bilsem-sinavi-nedir/" target="_blank" rel="noreferrer">BİLSEM Zeka (harici kaynak)</a>
-              <a href="https://ebilsem.com.tr/" target="_blank" rel="noreferrer">eBİLSEM (bağımsız kaynak)</a>
-              <a href="https://www.bilsem.tr/" target="_blank" rel="noreferrer">BİLSEM.tr (bağımsız rehber)</a>
+              <p>Sorular açık kaynaklardan derlenmiştir. Bu kaynaklardan yola çıkılarak benzer ve özgün alıştırmalar üretilmiştir.</p>
             </div>
           </details>
         </div>

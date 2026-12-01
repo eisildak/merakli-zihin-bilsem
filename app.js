@@ -1072,6 +1072,7 @@ const elements = {
   correctCount: document.querySelector("#correct-count"),
   skippedCount: document.querySelector("#skipped-count"),
   totalCount: document.querySelector("#total-count"),
+  reviewSection: document.querySelector("#review-section"),
   review: document.querySelector("#review-list"),
   home: document.querySelector("#home-button"),
   retry: document.querySelector("#retry-button"),
@@ -1304,7 +1305,7 @@ function renderQuestion() {
   elements.category.textContent = question.categoryLabel.toLocaleUpperCase("tr-TR");
   elements.difficulty.textContent = question.difficulty;
   elements.prompt.textContent = memoryPreview ? question.previewPrompt : question.memoryQuestion || question.prompt;
-  renderVisual(question);
+  renderVisual(question, memoryPreview);
   elements.feedback.hidden = true;
   elements.feedback.classList.remove("incorrect");
   elements.answers.hidden = memoryPreview;
@@ -1331,9 +1332,13 @@ function renderQuestion() {
   });
 }
 
-function renderVisual(question) {
+function renderVisual(question, isMemoryPreview) {
   elements.visual.replaceChildren();
   elements.visual.className = "question-visual";
+  if (question.previewPrompt && !isMemoryPreview) {
+    elements.visual.hidden = true;
+    return;
+  }
   elements.visual.hidden = false;
 
   if (question.cubeNet) {
@@ -1507,23 +1512,37 @@ function showResults() {
       : correct >= Math.ceil(activeQuestions.length * 0.7)
         ? "Harika iş çıkardın!"
         : "Çok güzel denedin!";
-  elements.resultMessage.textContent = sessionMode === "exam"
-    ? "Bu özgün alıştırma resmî MEB sınavı değildir. Cevaplarını ve çözümleri aşağıdan inceleyebilirsin."
-    : "Her alıştırma yeni bir keşif. Dilersen başka bir seviyede de çalışabilirsin.";
+  const reviewQuestions = activeQuestions
+    .map((question, index) => ({ question, response: responses[index], index }))
+    .filter(({ response }) => !response?.correct);
+  elements.resultMessage.textContent = reviewQuestions.length === 0
+    ? "Hepsini doğru yanıtladın! Harika iş çıkardın. 🌟"
+    : sessionMode === "exam"
+      ? "Bu özgün alıştırma resmî MEB sınavı değildir. Yanlış sorularına birlikte bakalım."
+      : "Her alıştırma yeni bir keşif. Yanlış sorularına birlikte bakalım.";
   elements.review.replaceChildren();
+  elements.reviewSection.hidden = reviewQuestions.length === 0;
 
-  activeQuestions.forEach((question, index) => {
-    const response = responses[index];
-    if (response?.correct) return;
-    const item = document.createElement("div");
+  reviewQuestions.forEach(({ question, response, index }) => {
+    const item = document.createElement("article");
     item.className = "review-item";
     const title = document.createElement("strong");
     title.textContent = `${index + 1}. soru · `;
-    const details = document.createElement("span");
-    details.textContent = response?.skipped
-      ? `Boş bıraktın. Doğru cevap: ${question.choices[question.answer]}`
-      : `Doğru cevap: ${question.choices[question.answer]}`;
-    item.append(title, details);
+    const prompt = document.createElement("p");
+    prompt.className = "review-question";
+    prompt.textContent = question.memoryQuestion || question.prompt;
+    const selectedAnswer = document.createElement("span");
+    selectedAnswer.className = "review-answer";
+    selectedAnswer.textContent = response?.skipped
+      ? "Bu soruyu boş bıraktın."
+      : `Senin cevabın: ${question.choices[response.selectedIndex]}`;
+    const correctAnswer = document.createElement("span");
+    correctAnswer.className = "review-correct";
+    correctAnswer.textContent = `Doğru cevap: ${question.choices[question.answer]}`;
+    const explanation = document.createElement("p");
+    explanation.className = "review-explanation";
+    explanation.textContent = question.explanation;
+    item.append(title, prompt, selectedAnswer, correctAnswer, explanation);
     elements.review.append(item);
   });
   showScreen("result");
