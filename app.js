@@ -1049,6 +1049,7 @@ const screens = {
 };
 const elements = {
   brand: document.querySelector(".brand"),
+  sources: document.querySelector(".sources"),
   avatar: document.querySelector("#avatar-button"),
   startExam: document.querySelector("#start-exam"),
   exit: document.querySelector("#exit-quiz"),
@@ -1559,6 +1560,11 @@ elements.startExam.addEventListener("click", openExamModal);
 elements.brand.addEventListener("click", (event) => {
   event.preventDefault();
   goHome();
+});
+document.addEventListener("click", (event) => {
+  if (elements.sources.open && !elements.sources.contains(event.target)) {
+    elements.sources.open = false;
+  }
 });
 elements.avatar.addEventListener("click", goHome);
 elements.exit.addEventListener("click", goHome);
