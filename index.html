@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f6f7ff">
+    <meta name="description" content="1., 2., 3. ve 4. sınıflar için ayrı BİLSEM denemeleri ve ortak pratik alıştırmaları.">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Meraklı Zihin | BİLSEM yolculuğu</title>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Meraklı Zihin ana sayfa">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>meraklı<span class="brand-accent">zihin</span></span>
+        </a>
+        <div class="topbar-right">
+          <span class="today-label"><span aria-hidden="true">☀️</span> Bugün harika bir gün!</span>
+          <button class="avatar" id="avatar-button" aria-label="Ana sayfaya dön">A</button>
+        </div>
+      </header>
+
+      <main id="main-content">
+        <section class="home-screen" id="home-screen">
+          <div class="welcome-row">
+            <div class="welcome-copy">
+              <p class="eyebrow">BİLSEM hazırlık • 1–4. sınıflar</p>
+              <h1>Merhaba, <span class="name-highlight">kaşif!</span> <span aria-hidden="true">👋</span></h1>
+              <p class="welcome-subtitle">Her gün biraz düşün, keşfet ve parlamaya devam et!</p>
+            </div>
+            <div class="streak-card">
+              <span class="streak-emoji" aria-hidden="true">🌟</span>
+              <div><strong id="best-score">0</strong><span id="best-score-label">2. sınıf rekoru</span></div>
+            </div>
+          </div>
+
+          <section class="hero-card" aria-labelledby="hero-heading">
+            <div class="hero-copy">
+              <span class="hero-kicker"><span aria-hidden="true">📝</span> SINAV BÖLÜMÜ</span>
+              <h2 id="hero-heading">Sınıfına özel<br>denemeye hazır mısın?</h2>
+              <p>Sınıfını ve Exam 1–10 arasından bir deneme seç; cevapları sonunda birlikte inceleyelim.</p>
+              <button class="button button-primary" id="start-exam">
+                Sınıfını seç <span aria-hidden="true">→</span>
+              </button>
+              <span class="hero-note">Sınıfa özel, karışık ve özgün BİLSEM tarzı denemeler</span>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="orbit orbit-one"></div>
+              <div class="orbit orbit-two"></div>
+              <span class="art-star star-one">✦</span>
+              <span class="art-star star-two">✦</span>
+              <span class="art-planet">🪐</span>
+              <span class="art-rocket">🚀</span>
+              <span class="art-cloud cloud-one">☁️</span>
+              <span class="art-cloud cloud-two">☁️</span>
+            </div>
+          </section>
+
+          <section class="skills-section" aria-labelledby="skills-heading">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">PRATİK BÖLÜMÜ</p>
+                <h2 id="skills-heading">Ortak pratik havuzundan bir konu seç</h2>
+              </div>
+              <span class="section-hint">Tüm sınıflar için ortak · açıklamalı sorular <span aria-hidden="true">↗</span></span>
+            </div>
+            <div class="skill-grid">
+              <button class="skill-card skill-pattern" data-practice="general" aria-label="Genel pratik seç">
+                <span class="skill-icon" aria-hidden="true">📖</span>
+                <span class="skill-info"><strong>Genel</strong><small>Karışık beceri soruları</small></span>
+                <span class="skill-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="skill-card skill-logic" data-practice="logic" aria-label="Mantık pratiği seç">
+                <span class="skill-icon" aria-hidden="true">💡</span>
+                <span class="skill-info"><strong>Mantık</strong><small>İpuçlarını birleştir</small></span>
+                <span class="skill-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="skill-card skill-memory" data-practice="memory" aria-label="Hafıza pratiği seç">
+                <span class="skill-icon" aria-hidden="true">🧠</span>
+                <span class="skill-info"><strong>Hafıza</strong><small>Gördüğünü aklında tut</small></span>
+                <span class="skill-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="skill-card skill-visual" data-practice="visual" aria-label="Görsel pratik seç">
+                <span class="skill-icon" aria-hidden="true">👁️</span>
+                <span class="skill-info"><strong>Görsel</strong><small>Şekilleri farklı açılardan incele</small></span>
+                <span class="skill-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="skill-card skill-attention" data-practice="attention" aria-label="Dikkat pratiği seç">
+                <span class="skill-icon" aria-hidden="true">🔎</span>
+                <span class="skill-info"><strong>Dikkat</strong><small>Detayları yakala</small></span>
+                <span class="skill-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="skill-card skill-number" data-practice="math" aria-label="Matematik pratiği seç">
+                <span class="skill-icon" aria-hidden="true">🔢</span>
+                <span class="skill-info"><strong>Matematik</strong><small>Sayıların dilini çöz</small></span>
+                <span class="skill-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </section>
+          <section class="resources-section" aria-labelledby="resources-heading">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">AİLELER İÇİN</p>
+                <h2 id="resources-heading">İncelediğimiz kaynaklar</h2>
+              </div>
+            </div>
+            <p class="resources-intro">Pratik bölümü ortak soru havuzunu kullanır; denemeler sınıfa göre ayrılır ve sorular havuzdan karışık seçilir. MEB'in 2026–2027 kılavuzu ön değerlendirmelerin tablet üzerinden yapılacağını ve 1–3. sınıfları kapsadığını belirtir; sabit soru sayısı veya uygulama süresi belirtmez. 4. sınıf içerikleri ek çalışma amaçlıdır. PDF'ler yayımlanmaz; alıştırmalar özgün hazırlanır.</p>
+            <div class="resource-grid">
+              <a class="resource-card resource-official" href="https://bilsem.meb.gov.tr/" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">🏛️</span>
+                <span><strong>MEB BİLSEM Portalı</strong><small>Resmî kurum bilgileri ve duyurular</small><em>Resmî kaynak</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card resource-official" href="https://orgm.meb.gov.tr/www/2026-2027-bilsem-ogrenci-tanilama-ve-yerlestirme-kilavuzu-yayimlandi/icerik/3701" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">📋</span>
+                <span><strong>MEB · 2026–2027 tanılama kılavuzu</strong><small>Tablet ön değerlendirme ve resmî süreç takvimi</small><em>Resmî kılavuz</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://bilsemonline.com/" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">📚</span>
+                <span><strong>BİLSEM Online</strong><small>Platformun tanıttığı soru ve çalışma alanları</small><em>Üçüncü taraf platform</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://bilsemonline.com/blog/bilsem-sinavi-cikmis-sinav-sorulari-ve-cevaplari" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">🧩</span>
+                <span><strong>BİLSEM Online · soru türleri</strong><small>Bellek, benzeşim, şifreleme ve görsel örnekler</small><em>Kaynak yazı · sorular kopyalanmamıştır</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://bilsemc2.com/blog/bilsemtablet-bilsem-tablet-sinavina-hazirlik-uygulamasi" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">📱</span>
+                <span><strong>bilsemtablet · çalışma rehberi</strong><small>Görsel akıl yürütme ve sınav provası hakkında</small><em>Üçüncü taraf kaynak · içerik kopyalanmamıştır</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://bilsemteknik.com/bilsem-sorulari" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">🧠</span>
+                <span><strong>BİLSEM Teknik · soru türleri</strong><small>Matris, örüntü, benzetim ve görsel düşünme</small><em>Üçüncü taraf kaynak · içerik kopyalanmamıştır</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://bilsemsoru.com/bilsem-sorulari.html" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">🔎</span>
+                <span><strong>BİLSEM Soru · çalışma başlıkları</strong><small>Dikkat, hafıza ve şekil ilişkileri</small><em>Üçüncü taraf kaynak · içerik kopyalanmamıştır</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://fliphtml5.com/qwrjo/dlbj/2._SINIF_B%C4%B0LSEM_TABLET%C4%B0M_-_K%C4%B0TAP%C3%87IK/" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">📖</span>
+                <span><strong>2. Sınıf BİLSEM Tabletim</strong><small>Kullanıcının paylaştığı çevrim içi kitapçık</small><em>Harici içerik · sorular kopyalanmamıştır</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://www.scribd.com/document/930239534/2-S%C4%B1n%C4%B1f-Netbil-Bilsem-EK" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">📚</span>
+                <span><strong>2. Sınıf Netbil BİLSEM</strong><small>Kullanıcının paylaştığı kaynak sayfası</small><em>Harici içerik · erişim koşulları sağlayıcıya aittir</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://numunekitap.com/iq/2-sinif/2-sinif-bilsem-hazirlik-seti#p=1" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">📚</span>
+                <span><strong>Numune Kitap · 2. sınıf hazırlık seti</strong><small>Kullanıcının paylaştığı kitap önizleme bağlantısı</small><em>Harici içerik · sorular kopyalanmamıştır</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://ilkokul1.com/platform/sinif/2" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">🎒</span>
+                <span><strong>İlkokul1 · 2. Sınıf BİLSEM</strong><small>Karma deneme ve hazırlık etkinlikleri</small><em>Harici kaynak · sorular kopyalanmamıştır</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://tr.pinterest.com/bilsemdeneme/bilsem-s%C4%B1nav%C4%B1-soru-%C3%B6rnekleri/" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">📌</span>
+                <span><strong>Pinterest · örnek panosu</strong><small>Görsel soru türleri için başvuru panosu</small><em>Bağımsız kullanıcı içeriği</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://bilsemzeka.com/bilsem-sinavi-nedir/" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">🧠</span>
+                <span><strong>BİLSEM Zeka</strong><small>Süreç ve hazırlık becerileri hakkında</small><em>Üçüncü taraf platform</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://ebilsem.com.tr/" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">🔭</span>
+                <span><strong>eBİLSEM</strong><small>BİLSEM ve özel yetenekli öğrenciler hakkında</small><em>Bağımsız bilgilendirme</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="resource-card" href="https://www.bilsem.tr/" target="_blank" rel="noreferrer">
+                <span class="resource-icon" aria-hidden="true">🌱</span>
+                <span><strong>BİLSEM.tr</strong><small>Tanılama süreci ve yetenek alanları</small><em>Bağımsız rehber · MEB sitesi değildir</em></span>
+                <span class="resource-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </section>
+          <p class="disclaimer">Exam 1–10 ve pratik soruları özgün alıştırmalardır; resmî MEB sorusu veya sınavı değildir. Soru sayısı ve süre resmî format olarak sunulmaz.</p>
+        </section>
+
+        <section class="quiz-screen" id="quiz-screen" hidden aria-live="polite">
+          <div class="quiz-top">
+            <button class="back-button" id="exit-quiz"><span aria-hidden="true">←</span> Ana sayfa</button>
+            <div class="quiz-progress-copy"><strong id="question-count">Soru 1 / 40</strong><span id="question-stage">Deneme sınavı</span></div>
+            <div class="progress-track" role="progressbar" aria-label="Deneme ilerlemesi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track">
+              <span id="progress-fill"></span>
+            </div>
+            <span class="quiz-star-count" id="quiz-stars" aria-label="Kazanılan yıldız">⭐ 0</span>
+          </div>
+          <article class="question-card">
+            <div class="question-heading">
+              <span class="question-tag" id="question-category">ÖRÜNTÜ</span>
+              <span class="difficulty" id="question-difficulty">Kolay</span>
+            </div>
+            <h1 id="question-prompt"></h1>
+            <div class="question-visual" id="question-visual" hidden></div>
+            <div class="answer-grid" id="answer-grid" role="group" aria-label="Cevap seçenekleri"></div>
+            <div class="feedback" id="feedback" hidden role="status"></div>
+            <div class="question-actions">
+              <button class="skip-button" id="skip-question">Bu soruyu geç</button>
+              <button class="button button-primary next-button" id="next-question" hidden>Devam et <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+          <div class="quiz-footer"><span aria-hidden="true">💛</span> Acele etme, dikkatlice düşün. Yanlış yapmak da öğrenmenin bir parçası!</div>
+        </section>
+
+        <section class="result-screen" id="result-screen" hidden>
+          <div class="result-card">
+            <div class="result-confetti" aria-hidden="true">🎉</div>
+            <p class="eyebrow" id="result-eyebrow">DENEME TAMAMLANDI</p>
+            <h1 id="result-title">Harika iş çıkardın!</h1>
+            <p class="result-message" id="result-message"></p>
+            <div class="result-score">
+              <span class="result-big" id="result-stars">0</span>
+              <span id="result-score-label">⭐ yıldız kazandın</span>
+            </div>
+            <div class="result-stats">
+              <div><strong id="correct-count">0</strong><span>Doğru</span></div>
+              <div><strong id="skipped-count">0</strong><span>Boş</span></div>
+              <div><strong id="total-count">0</strong><span>Toplam soru</span></div>
+            </div>
+            <div class="review-list" id="review-list"></div>
+            <div class="result-actions">
+              <button class="button button-secondary" id="home-button">Ana sayfa</button>
+              <button class="button button-primary" id="retry-button">Bir daha dene <span aria-hidden="true">↻</span></button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div class="modal-backdrop" id="difficulty-modal" hidden>
+        <section class="practice-modal" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+          <div class="modal-heading-row">
+            <span class="modal-icon" aria-hidden="true">📊</span>
+            <div><p class="eyebrow">PRATİK BÖLÜMÜ</p><h2 id="modal-heading">Seviyeni seç</h2></div>
+            <button class="modal-close" id="close-practice-modal" aria-label="Pencereyi kapat">×</button>
+          </div>
+          <p class="modal-subtitle" id="modal-category-name">Bu konuda hangi seviyede çalışmak istersin?</p>
+          <div class="difficulty-options">
+            <button class="difficulty-option easy-level" data-level="easy">
+              <span aria-hidden="true">🌱</span><strong>Kolay</strong><small id="easy-count">0 soru</small>
+            </button>
+            <button class="difficulty-option medium-level" data-level="medium">
+              <span aria-hidden="true">🌤️</span><strong>Orta</strong><small id="medium-count">0 soru</small>
+            </button>
+            <button class="difficulty-option hard-level" data-level="hard">
+              <span aria-hidden="true">🚀</span><strong>Zor</strong><small id="hard-count">0 soru</small>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <div class="modal-backdrop" id="exam-modal" hidden>
+        <section class="practice-modal" role="dialog" aria-modal="true" aria-labelledby="exam-modal-heading">
+          <div class="modal-heading-row">
+            <span class="modal-icon" aria-hidden="true">📝</span>
+            <div><p class="eyebrow">SINAV BÖLÜMÜ</p><h2 id="exam-modal-heading">Sınıfını seç</h2></div>
+            <button class="modal-close" id="close-exam-modal" aria-label="Pencereyi kapat">×</button>
+          </div>
+          <p class="modal-subtitle" id="exam-modal-subtitle">Her sınıfın soru havuzu ayrıdır. Sonraki adımda 10 formdan birini seç.</p>
+          <div class="exam-grade-options" id="exam-grade-options">
+            <button class="exam-grade-option" data-exam-grade="1"><strong>1. Sınıf</strong><small data-grade-count></small></button>
+            <button class="exam-grade-option" data-exam-grade="2"><strong>2. Sınıf</strong><small data-grade-count></small></button>
+            <button class="exam-grade-option" data-exam-grade="3"><strong>3. Sınıf</strong><small data-grade-count></small></button>
+            <button class="exam-grade-option" data-exam-grade="4"><strong>4. Sınıf</strong><small data-grade-count></small></button>
+          </div>
+          <div class="exam-form-options" id="exam-form-options" hidden></div>
+          <button class="back-button exam-back-button" id="back-exam-grades" hidden><span aria-hidden="true">←</span> Sınıf seçimine dön</button>
+        </section>
+      </div>
+
+      <footer class="app-footer">
+        <span>Merak etmek öğrenmenin ilk adımıdır ✨</span>
+        <details class="sources">
+          <summary>İçerik hakkında</summary>
+          <p>Bu kaynaklar içerik ve beceri başlıklarını incelemek içindir. Harici platformlardaki sorular bu sayfaya alınmamıştır; erişim koşulları ve içerik sağlayıcının kendi sorumluluğundadır.</p>
+          <a href="https://bilsem.meb.gov.tr/" target="_blank" rel="noreferrer">MEB BİLSEM portalı (resmî)</a>
+          <a href="https://orgm.meb.gov.tr/www/2026-2027-bilsem-ogrenci-tanilama-ve-yerlestirme-kilavuzu-yayimlandi/icerik/3701" target="_blank" rel="noreferrer">2026–2027 tanılama kılavuzu (resmî MEB)</a>
+          <a href="https://bilsemonline.com/" target="_blank" rel="noreferrer">BİLSEM Online (harici platform)</a>
+          <a href="https://bilsemc2.com/blog/bilsemtablet-bilsem-tablet-sinavina-hazirlik-uygulamasi" target="_blank" rel="noreferrer">bilsemtablet çalışma rehberi (harici kaynak)</a>
+          <a href="https://bilsemteknik.com/bilsem-sorulari" target="_blank" rel="noreferrer">BİLSEM Teknik (harici kaynak)</a>
+          <a href="https://bilsemsoru.com/bilsem-sorulari.html" target="_blank" rel="noreferrer">BİLSEM Soru (harici kaynak)</a>
+          <a href="https://bilsemzeka.com/bilsem-sinavi-nedir/" target="_blank" rel="noreferrer">BİLSEM Zeka (harici kaynak)</a>
+          <a href="https://ebilsem.com.tr/" target="_blank" rel="noreferrer">eBİLSEM (bağımsız kaynak)</a>
+          <a href="https://www.bilsem.tr/" target="_blank" rel="noreferrer">BİLSEM.tr (bağımsız rehber)</a>
+        </details>
+      </footer>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
