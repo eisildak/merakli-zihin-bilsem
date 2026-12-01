@@ -1105,7 +1105,7 @@ const levels = {
   hard: { label: "Zor", difficulties: ["Kaşif seviyesi", "Büyük meydan okuma"] }
 };
 const rowLabels = ["A", "B", "C", "D", "E"];
-const EXAM_QUESTION_LIMIT = 40;
+const EXAM_QUESTION_LIMIT = 20;
 const EXAM_FORM_COUNT = 10;
 const examForms = {};
 

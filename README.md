@@ -1,6 +1,6 @@
 # Meraklı Zihin · BİLSEM hazırlık
 
-1–4. sınıflar için özgün BİLSEM tarzı pratik soruları ve 40 soruluk deneme formları sunan statik bir web uygulaması.
+1–4. sınıflar için özgün BİLSEM tarzı pratik soruları ve 20 soruluk deneme formları sunan statik bir web uygulaması.
 
 ## Yerel kullanım
 
